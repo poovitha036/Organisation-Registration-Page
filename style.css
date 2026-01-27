@@ -1,0 +1,81 @@
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/* Page Background */
+body {
+    background-color: #F3F4F6; /* Page background */
+}
+
+/* Centering */
+.page {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Card */
+.card {
+    background-color: #FFFFFF; /* Card background */
+    width: 320px;
+    padding: 24px;
+    border-radius: 8px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+    text-align: center;
+}
+
+/* Heading */
+.card h2 {
+    color: #1F2937; /* Main text */
+    margin-bottom: 20px;
+}
+
+/* Inputs */
+.card input {
+    width: 100%;
+    padding: 10px 12px;
+    margin-bottom: 12px;
+    border: 1px solid #D1D5DB;
+    border-radius: 6px;
+    font-size: 14px;
+}
+
+.card input:focus {
+    outline: none;
+    border-color: #3B82F6; /* Primary color */
+}
+
+/* Button */
+.card button {
+    width: 100%;
+    padding: 10px;
+    background-color: #3B82F6; /* Primary actions */
+    color: #FFFFFF;
+    border: none;
+    border-radius: 6px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.card button:hover {
+    background-color: #2563EB;
+}
+
+/* Back Link */
+.back-link {
+    display: inline-block;
+    margin-top: 14px;
+    font-size: 13px;
+    color: #3B82F6;
+    text-decoration: none;
+}
+
+.back-link:hover {
+    text-decoration: underline;
+}
